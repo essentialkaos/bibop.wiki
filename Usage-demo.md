@@ -1,2 +1,2 @@
-https://github.com/essentialkaos/bibop/assets/182020/bc4b0c56-6920-42a4-b14e-77faa8aac4e6
+https://github.com/essentialkaos/bibop/assets/182020/c63dc147-fa44-40df-92e2-12f530c411af
 
